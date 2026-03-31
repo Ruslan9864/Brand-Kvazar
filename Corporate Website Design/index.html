@@ -1,15 +1,744 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASTRA — Strategic Brand Architecture</title>
+    <meta name="description" content="Designing Brand Systems with a Growth Orbit. Strategic architecture for brands that require systematic precision.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scroll Progress -->
+    <div class="scroll-progress"></div>
+    <div class="scroll-indicator">
+        <div class="scroll-indicator-track">
+            <div class="scroll-indicator-fill"></div>
+        </div>
+        <div class="scroll-indicator-label">SCROLL PROGRESS</div>
+    </div>
 
-  <!DOCTYPE html>
-  <html lang="en">
-    <head>
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Corporate Website Design</title>
-    </head>
+    <!-- Navigation -->
+    <nav class="navigation" id="navigation">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#" class="logo">
+                    <div class="logo-icon">
+                        <div class="logo-dot"></div>
+                    </div>
+                    <div class="logo-text">
+                        <div class="logo-title">ASTRA</div>
+                        <div class="logo-subtitle">KVAZAR</div>
+                    </div>
+                </a>
 
-    <body>
-      <div id="root"></div>
-      <script type="module" src="/src/main.tsx"></script>
-    </body>
-  </html>
-  
+                <div class="nav-links" id="navLinks">
+                    <a href="#method" class="nav-link">Method</a>
+                    <a href="#products" class="nav-link">Products</a>
+                    <a href="#feed" class="nav-link">Technical Feed</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                    <a href="#contact" class="nav-cta">Start Engagement</a>
+                </div>
+
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span class="menu-icon"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <canvas id="constellationCanvas" class="constellation-canvas"></canvas>
+        
+        <div class="container">
+            <div class="hero-content fade-in-up">
+                <div class="coordinate-marker">
+                    <div class="marker-dot"></div>
+                    <span class="marker-text">39.6270° N, 66.9750° E — Samarkand Observatory</span>
+                </div>
+
+                <h1 class="hero-title">
+                    Designing Brand Systems<br>
+                    with a <span class="highlight">Growth Orbit<span class="underline"></span></span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    Strategic architecture for brands that require systematic precision.
+                    We build not campaigns, but coordinate systems for sustained market dominance.
+                </p>
+
+                <div class="metrics-grid">
+                    <div class="metric-item">
+                        <div class="metric-number">0.001%</div>
+                        <div class="metric-label">Agencies at this level</div>
+                    </div>
+                    <div class="metric-item">
+                        <div class="metric-number">94%</div>
+                        <div class="metric-label">Client retention rate</div>
+                    </div>
+                    <div class="metric-item">
+                        <div class="metric-number">3.2x</div>
+                        <div class="metric-label">Avg. market growth</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid-overlay"></div>
+    </section>
+
+    <!-- Gap Section -->
+    <section class="gap-section section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <div class="section-tag">
+                    <div class="tag-line"></div>
+                    <span>Problem Space Analysis</span>
+                </div>
+                <h2 class="section-title">
+                    Market Chaos & <span class="highlight">Visual Noise</span>
+                </h2>
+            </div>
+
+            <div class="problem-grid">
+                <div class="problem-card fade-in-up">
+                    <svg class="problem-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                        <polyline points="17 6 23 6 23 12"></polyline>
+                    </svg>
+                    <div class="problem-metric">73%</div>
+                    <h3 class="problem-title">Provincial Meaning Collapse</h3>
+                    <p class="problem-description">
+                        Local brands lose to global standards. No structural defense against market entropy.
+                    </p>
+                </div>
+
+                <div class="problem-card fade-in-up">
+                    <svg class="problem-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                    </svg>
+                    <div class="problem-metric">2.1x</div>
+                    <h3 class="problem-title">Visual Noise Multiplier</h3>
+                    <p class="problem-description">
+                        Exponential growth of meaningless design. Signal drowns in decorative pollution.
+                    </p>
+                </div>
+
+                <div class="problem-card fade-in-up">
+                    <svg class="problem-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <circle cx="12" cy="12" r="6"></circle>
+                        <circle cx="12" cy="12" r="2"></circle>
+                    </svg>
+                    <div class="problem-metric">0.3%</div>
+                    <h3 class="problem-title">Strategic Coherence</h3>
+                    <p class="problem-description">
+                        Most agencies operate at tactical level. No systematic architecture for growth.
+                    </p>
+                </div>
+            </div>
+
+            <div class="data-visualization fade-in-up">
+                <div class="data-header">
+                    <span class="data-label">Market Signal Degradation — 2020–2026</span>
+                    <span class="data-label">Entropy Index</span>
+                </div>
+                <div class="data-chart">
+                    <div class="chart-bar" style="left: 0%; height: 20px;" data-year="2020"></div>
+                    <div class="chart-bar" style="left: 16.67%; height: 26px;" data-year="2021"></div>
+                    <div class="chart-bar" style="left: 33.33%; height: 34px;" data-year="2022"></div>
+                    <div class="chart-bar" style="left: 50%; height: 44px;" data-year="2023"></div>
+                    <div class="chart-bar" style="left: 66.67%; height: 57px;" data-year="2024"></div>
+                    <div class="chart-bar" style="left: 83.33%; height: 74px;" data-year="2025"></div>
+                    <div class="chart-bar" style="left: 100%; height: 96px;" data-year="2026"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Method Section -->
+    <section class="method-section section" id="method">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <div class="section-tag">
+                    <div class="tag-line"></div>
+                    <span>Methodology</span>
+                </div>
+                <h2 class="section-title">
+                    The <span class="highlight">Astrolabe Method</span>
+                </h2>
+                <p class="section-description">
+                    Ancient astronomers used astrolabes to map celestial mechanics.
+                    We use the same principle to map market dynamics and build navigational systems for brands.
+                </p>
+            </div>
+
+            <div class="method-list">
+                <div class="method-item fade-in-up">
+                    <div class="method-left">
+                        <svg class="method-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                        <div class="method-number">01</div>
+                        <h3 class="method-title">Research</h3>
+                        <div class="method-subtitle">OSINT & Market Intelligence</div>
+                    </div>
+                    <div class="method-right">
+                        <p class="method-description">
+                            Deep reconnaissance of competitive landscapes. We map hidden structures and power dynamics using intelligence methodologies.
+                        </p>
+                        <div class="method-capabilities">
+                            <div class="capability-item">
+                                <div class="capability-dot"></div>
+                                <span>Competitive signal analysis</span>
+                            </div>
+                            <div class="capability-item">
+                                <div class="capability-dot"></div>
+                                <span>Market entropy mapping</span>
+                            </div>
+                            <div class="capability-item">
+                                <div class="capability-dot"></div>
+                                <span>Strategic gap identification</span>
+                            </div>
+                            <div class="capability-item">
+                                <div class="capability-dot"></div>
+                                <span>Brand positioning matrices</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="method-item fade-in-up">
+                    <div class="method-left">
+                        <svg class="method-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                        </svg>
+                        <div class="method-number">02</div>
+                        <h3 class="method-title">Strategy</h3>
+                        <div class="method-subtitle">Coordinate System Design</div>
+                    </div>
+                    <div class="method-right">
+                        <p class="method-description">
+                            We don't create marketing plans. We architect coordinate systems that define your market position with mathematical precision.
+                        </p>
+                        <div class="method-capabilities">
+                            <div class="capability-item">
+                                <div class="capability-dot"></div>
+                                <span>Strategic axis definition</span>
+                            </div>
+                            <div class="capability-item">
+                                <div class="capability-dot"></div>
+                                <span>Growth orbit modeling</span>
+                            </div>
+                            <div class="capability-item">
+                                <div class="capability-dot"></div>
+                                <span>Semantic territory claims</span>
+                            </div>
+                            <div class="capability-item">
+                                <div class="capability-dot"></div>
+                                <span>Competitive moat engineering</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="method-item fade-in-up">
+                    <div class="method-left">
+                        <svg class="method-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <rect x="3" y="3" width="7" height="7"></rect>
+                            <rect x="14" y="3" width="7" height="7"></rect>
+                            <rect x="14" y="14" width="7" height="7"></rect>
+                            <rect x="3" y="14" width="7" height="7"></rect>
+                        </svg>
+                        <div class="method-number">03</div>
+                        <h3 class="method-title">System</h3>
+                        <div class="method-subtitle">Modular Architecture</div>
+                    </div>
+                    <div class="method-right">
+                        <p class="method-description">
+                            Brand as a system, not a logo. Every element follows structural logic. Every decision has computational justification.
+                        </p>
+                        <div class="method-capabilities">
+                            <div class="capability-item">
+                                <div class="capability-dot"></div>
+                                <span>Visual language systems</span>
+                            </div>
+                            <div class="capability-item">
+                                <div class="capability-dot"></div>
+                                <span>Typographic hierarchies</span>
+                            </div>
+                            <div class="capability-item">
+                                <div class="capability-dot"></div>
+                                <span>Color theory frameworks</span>
+                            </div>
+                            <div class="capability-item">
+                                <div class="capability-dot"></div>
+                                <span>Grid & proportion systems</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="method-item fade-in-up">
+                    <div class="method-left">
+                        <svg class="method-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect>
+                            <path d="M9 22v-4h6v4"></path>
+                            <path d="M8 6h.01"></path>
+                            <path d="M16 6h.01"></path>
+                            <path d="M12 6h.01"></path>
+                            <path d="M12 10h.01"></path>
+                            <path d="M12 14h.01"></path>
+                            <path d="M16 10h.01"></path>
+                            <path d="M16 14h.01"></path>
+                            <path d="M8 10h.01"></path>
+                            <path d="M8 14h.01"></path>
+                        </svg>
+                        <div class="method-number">04</div>
+                        <h3 class="method-title">Architecture</h3>
+                        <div class="method-subtitle">Implementation Framework</div>
+                    </div>
+                    <div class="method-right">
+                        <p class="method-description">
+                            We build the infrastructure for brand operations. Not templates—engineering specifications for systematic execution.
+                        </p>
+                        <div class="method-capabilities">
+                            <div class="capability-item">
+                                <div class="capability-dot"></div>
+                                <span>Brand management systems</span>
+                            </div>
+                            <div class="capability-item">
+                                <div class="capability-dot"></div>
+                                <span>Asset generation frameworks</span>
+                            </div>
+                            <div class="capability-item">
+                                <div class="capability-dot"></div>
+                                <span>Quality control protocols</span>
+                            </div>
+                            <div class="capability-item">
+                                <div class="capability-dot"></div>
+                                <span>Evolution roadmaps</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="process-diagram fade-in-up">
+                <div class="diagram-label">Process Architecture — Sequential Dependencies</div>
+                <div class="diagram-steps">
+                    <div class="diagram-step">
+                        <div class="step-box">1</div>
+                        <div class="step-label">Research</div>
+                    </div>
+                    <div class="step-connector"></div>
+                    <div class="diagram-step">
+                        <div class="step-box">2</div>
+                        <div class="step-label">Strategy</div>
+                    </div>
+                    <div class="step-connector"></div>
+                    <div class="diagram-step">
+                        <div class="step-box">3</div>
+                        <div class="step-label">System</div>
+                    </div>
+                    <div class="step-connector"></div>
+                    <div class="diagram-step">
+                        <div class="step-box">4</div>
+                        <div class="step-label">Architecture</div>
+                    </div>
+                </div>
+                <div class="diagram-grid"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Section -->
+    <section class="product-section section" id="products">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <div class="section-tag">
+                    <div class="tag-line"></div>
+                    <span>Product Ecosystem</span>
+                </div>
+                <h2 class="section-title">
+                    Management Tools, Not <span class="highlight">Design Packages</span>
+                </h2>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-card fade-in-up">
+                    <svg class="product-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                        <circle cx="18" cy="5" r="3"></circle>
+                        <circle cx="6" cy="12" r="3"></circle>
+                        <circle cx="18" cy="19" r="3"></circle>
+                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                    </svg>
+
+                    <h3 class="product-title">Brand Architecture Blueprint</h3>
+                    <div class="product-subtitle">Strategic Foundation System</div>
+                    <p class="product-description">
+                        Complete architectural documentation for your brand. Not a style guide—an operational manual with mathematical precision.
+                    </p>
+
+                    <div class="product-deliverables">
+                        <div class="deliverables-label">Core Deliverables</div>
+                        <div class="deliverables-list">
+                            <div class="deliverable-item">
+                                <div class="deliverable-dot"></div>
+                                <span>Strategic positioning maps</span>
+                            </div>
+                            <div class="deliverable-item">
+                                <div class="deliverable-dot"></div>
+                                <span>Visual system specifications</span>
+                            </div>
+                            <div class="deliverable-item">
+                                <div class="deliverable-dot"></div>
+                                <span>Typographic hierarchies</span>
+                            </div>
+                            <div class="deliverable-item">
+                                <div class="deliverable-dot"></div>
+                                <span>Color computation frameworks</span>
+                            </div>
+                            <div class="deliverable-item">
+                                <div class="deliverable-dot"></div>
+                                <span>Grid & proportion systems</span>
+                            </div>
+                            <div class="deliverable-item">
+                                <div class="deliverable-dot"></div>
+                                <span>Implementation protocols</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-metrics">
+                        <div class="metric-col">
+                            <div class="metric-col-label">Timeline</div>
+                            <div class="metric-col-value">8–12 weeks</div>
+                        </div>
+                        <div class="metric-col">
+                            <div class="metric-col-label">Format</div>
+                            <div class="metric-col-value">Technical specifications</div>
+                        </div>
+                        <div class="metric-col">
+                            <div class="metric-col-label">Updates</div>
+                            <div class="metric-col-value">Quarterly evolution</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card fade-in-up">
+                    <svg class="product-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                        <polyline points="10 9 9 9 8 9"></polyline>
+                    </svg>
+
+                    <h3 class="product-title">Strategic Audit</h3>
+                    <div class="product-subtitle">Competitive Intelligence Report</div>
+                    <p class="product-description">
+                        Deep reconnaissance of your market position. OSINT-grade analysis revealing hidden structures and strategic opportunities.
+                    </p>
+
+                    <div class="product-deliverables">
+                        <div class="deliverables-label">Core Deliverables</div>
+                        <div class="deliverables-list">
+                            <div class="deliverable-item">
+                                <div class="deliverable-dot"></div>
+                                <span>Market entropy analysis</span>
+                            </div>
+                            <div class="deliverable-item">
+                                <div class="deliverable-dot"></div>
+                                <span>Competitive mapping</span>
+                            </div>
+                            <div class="deliverable-item">
+                                <div class="deliverable-dot"></div>
+                                <span>Signal-to-noise ratios</span>
+                            </div>
+                            <div class="deliverable-item">
+                                <div class="deliverable-dot"></div>
+                                <span>Strategic gap identification</span>
+                            </div>
+                            <div class="deliverable-item">
+                                <div class="deliverable-dot"></div>
+                                <span>Positioning recommendations</span>
+                            </div>
+                            <div class="deliverable-item">
+                                <div class="deliverable-dot"></div>
+                                <span>Growth orbit projections</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-metrics">
+                        <div class="metric-col">
+                            <div class="metric-col-label">Timeline</div>
+                            <div class="metric-col-value">3–4 weeks</div>
+                        </div>
+                        <div class="metric-col">
+                            <div class="metric-col-label">Format</div>
+                            <div class="metric-col-value">Classified documentation</div>
+                        </div>
+                        <div class="metric-col">
+                            <div class="metric-col-label">Updates</div>
+                            <div class="metric-col-value">On-demand refresh</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pricing-card fade-in-up">
+                <div class="pricing-label">Investment Framework</div>
+                <p class="pricing-text">
+                    We don't publish pricing. Each engagement is architected based on complexity, timeline, and strategic scope. 
+                    Typical investments range from $45,000 to $180,000 for complete systems.
+                </p>
+                <p class="pricing-note">
+                    We work with organizations that understand the difference between cost and investment. 
+                    If you require comparative quotes, we're not the right partner.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Building Section -->
+    <section class="building-section section" id="feed">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <div class="section-tag">
+                    <div class="tag-line"></div>
+                    <span>Technical Feed</span>
+                </div>
+                <h2 class="section-title">
+                    Building in <span class="highlight">Public</span>
+                </h2>
+                <p class="section-description">
+                    We share our methodology, research, and systematic approaches.
+                    Transparency as a trust mechanism. Quality speaks through documentation.
+                </p>
+            </div>
+
+            <div class="feed-list">
+                <div class="feed-item fade-in-up">
+                    <div class="feed-left">
+                        <svg class="feed-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                        <div class="feed-date">2026.03.28</div>
+                    </div>
+                    <div class="feed-right">
+                        <div class="feed-category">System Architecture</div>
+                        <h3 class="feed-title">Modular Grid Framework v2.4</h3>
+                        <p class="feed-description">
+                            New 12-column mathematical grid system with golden ratio proportions. Tested across 47 breakpoint scenarios.
+                        </p>
+                        <div class="feed-tags">
+                            <span class="feed-tag">Grid Theory</span>
+                            <span class="feed-tag">Proportions</span>
+                            <span class="feed-tag">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="feed-item fade-in-up">
+                    <div class="feed-left">
+                        <svg class="feed-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <line x1="21" y1="10" x2="3" y2="10"></line>
+                            <line x1="21" y1="6" x2="3" y2="6"></line>
+                            <line x1="21" y1="14" x2="3" y2="14"></line>
+                            <line x1="21" y1="18" x2="3" y2="18"></line>
+                        </svg>
+                        <div class="feed-date">2026.03.25</div>
+                    </div>
+                    <div class="feed-right">
+                        <div class="feed-category">Typography</div>
+                        <h3 class="feed-title">Hierarchical Scale Analysis</h3>
+                        <p class="feed-description">
+                            Research on optimal type scales for brand authority. Comparing modular (1.25) vs golden (1.618) progressions.
+                        </p>
+                        <div class="feed-tags">
+                            <span class="feed-tag">Type Systems</span>
+                            <span class="feed-tag">Hierarchy</span>
+                            <span class="feed-tag">Research</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="feed-item fade-in-up">
+                    <div class="feed-left">
+                        <svg class="feed-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                        </svg>
+                        <div class="feed-date">2026.03.22</div>
+                    </div>
+                    <div class="feed-right">
+                        <div class="feed-category">Color Science</div>
+                        <h3 class="feed-title">Perceptual Color Mapping</h3>
+                        <p class="feed-description">
+                            OKLCH color space implementation for consistent luminosity. Technical documentation for systematic palette generation.
+                        </p>
+                        <div class="feed-tags">
+                            <span class="feed-tag">Color Theory</span>
+                            <span class="feed-tag">Perception</span>
+                            <span class="feed-tag">Systems</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="feed-item fade-in-up">
+                    <div class="feed-left">
+                        <svg class="feed-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <line x1="6" y1="3" x2="6" y2="15"></line>
+                            <circle cx="18" cy="6" r="3"></circle>
+                            <circle cx="6" cy="18" r="3"></circle>
+                            <path d="M18 9a9 9 0 0 1-9 9"></path>
+                        </svg>
+                        <div class="feed-date">2026.03.19</div>
+                    </div>
+                    <div class="feed-right">
+                        <div class="feed-category">Process</div>
+                        <h3 class="feed-title">Version Control for Brand Assets</h3>
+                        <p class="feed-description">
+                            Git-based workflow for brand management. Tracking every design decision with commit-level precision.
+                        </p>
+                        <div class="feed-tags">
+                            <span class="feed-tag">Workflow</span>
+                            <span class="feed-tag">Version Control</span>
+                            <span class="feed-tag">Operations</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="blueprint-showcase fade-in-up">
+                <div class="blueprint-label">Sample Output — Brand Architecture Blueprint Extract</div>
+                <div class="blueprint-content">
+                    <div class="blueprint-grid"></div>
+                    <div class="blueprint-annotation" style="left: 10%; top: 20%;">
+                        <div class="annotation-dot"></div>
+                        <div class="annotation-text">
+                            <div class="annotation-label">Primary Brand Mark</div>
+                            <div class="annotation-size">120×120</div>
+                        </div>
+                    </div>
+                    <div class="blueprint-annotation" style="left: 45%; top: 35%;">
+                        <div class="annotation-dot"></div>
+                        <div class="annotation-text">
+                            <div class="annotation-label">Typography Scale</div>
+                            <div class="annotation-size">1.250 (Major Third)</div>
+                        </div>
+                    </div>
+                    <div class="blueprint-annotation" style="left: 70%; top: 55%;">
+                        <div class="annotation-dot"></div>
+                        <div class="annotation-text">
+                            <div class="annotation-label">Color System</div>
+                            <div class="annotation-size">OKLCH Space</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-brand">
+                        <h3 class="footer-logo">ASTRA</h3>
+                        <div class="footer-tagline">KVAZAR STRATEGIC ARCHITECTURE</div>
+                    </div>
+
+                    <p class="footer-text">
+                        We operate from Samarkand—not as exoticism, but as strategic positioning.
+                        Distance provides clarity. The air is clearer here.
+                    </p>
+
+                    <div class="footer-philosophy">
+                        <div class="philosophy-label">Philosophy</div>
+                        <p class="philosophy-text">
+                            "Every line must have a mathematical reason for existing. 
+                            Every color, a perceptual justification. Every decision, a strategic rationale."
+                        </p>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <div class="footer-section">
+                        <div class="footer-section-label">Location</div>
+                        <div class="footer-location">
+                            <svg class="location-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <div>
+                                <div class="location-name">Samarkand, Uzbekistan</div>
+                                <div class="location-coords">39.6270° N, 66.9750° E</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="footer-section">
+                        <div class="footer-section-label">Contact</div>
+                        <div class="footer-links">
+                            <a href="mailto:observatory@astra.uz" class="footer-link">
+                                <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                                observatory@astra.uz
+                            </a>
+                            <a href="#" class="footer-link">
+                                <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                                Technical Documentation
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="footer-section">
+                        <div class="footer-section-label">Engagement Criteria</div>
+                        <p class="footer-criteria">
+                            We work with organizations that value systematic thinking over aesthetic trends.
+                            Minimum engagement: $45,000. Response time: 48–72 hours.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    © 2026 ASTRA. Strategic Brand Architecture. All systems proprietary.
+                </div>
+                <div class="footer-legal">
+                    <a href="#" class="legal-link">Privacy Framework</a>
+                    <a href="#" class="legal-link">Terms of Engagement</a>
+                </div>
+            </div>
+
+            <div class="footer-tagline-final">
+                <p>Where Structure Meets Strategy</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
